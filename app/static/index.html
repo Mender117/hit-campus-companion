@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HIT Campus Companion · 登录</title>
+  <link rel="icon" href="/favicon.svg?v=hit-campus">
+  <link rel="stylesheet" href="/styles.css?v=hit-campus">
+</head>
+<body class="portal-page">
+  <header class="topbar portal-topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">HIT</div>
+      <div>
+        <p class="eyebrow">哈尔滨工业大学</p>
+        <h1>HIT Campus Companion</h1>
+      </div>
+    </div>
+    <div class="status-row">
+      <span id="serviceState" class="pill warn">连接中</span>
+      <span id="modelState" class="pill warn">模型读取中</span>
+    </div>
+  </header>
+
+  <main class="login-shell">
+    <section class="campus-intro" aria-labelledby="campusTitle">
+      <img class="campus-photo" src="/assets/hit-main-building.jpg" alt="哈尔滨工业大学主楼" width="1280" height="960">
+      <div class="campus-intro-copy">
+        <h2 id="campusTitle">校园陪伴与心理支持</h2>
+        <p>在学业压力、睡眠或人际关系让你感到困扰时，从一段对话开始。</p>
+      </div>
+      <div class="campus-photo-credit">
+        <a href="https://commons.wikimedia.org/wiki/File:Main_Building_HIT.jpg" target="_blank" rel="noopener noreferrer">主楼摄影 · Mike hangzhou</a>
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>
+      </div>
+    </section>
+
+    <div class="portal-actions">
+      <section class="login-panel" aria-labelledby="loginTitle">
+        <h2 id="loginTitle">登录工作台</h2>
+        <form id="loginForm" class="login-form">
+          <label>
+            <span>用户名</span>
+            <input id="username" value="student" autocomplete="username">
+          </label>
+          <label>
+            <span>密码</span>
+            <input id="password" value="student123" type="password" autocomplete="current-password">
+          </label>
+          <button class="primary full" type="submit">登录并进入</button>
+          <p id="loginState" class="hint">学生：student / student123，管理员：admin / admin123</p>
+        </form>
+      </section>
+
+      <section class="entry-grid" aria-label="角色入口说明">
+        <article class="entry-card student-entry">
+          <h3>学生端</h3>
+          <p>开启陪伴对话，查看历史会话。</p>
+        </article>
+        <article class="entry-card admin-entry">
+          <h3>管理员端</h3>
+          <p>查看风险报告、跟进个案和维护知识库。</p>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <script src="/app.js?v=role-split-20260617"></script>
+</body>
+</html>
